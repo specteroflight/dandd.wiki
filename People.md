@@ -44,7 +44,7 @@ Finethar harbors resentment towards the adventurers, as they burned and looted h
 ## Blurb
 Guz was a half-orc that was fiercely loyal to Ahmed Noke. He was working on learning to paint, and his confidence was improving, if not his skill. Guz was killed at Shinebright's Estate protecting Noke.
 
-# Woman Hanging Laundry at Night
+# Belinda Romero
 
 ## Basic Info
 * Dwarf
