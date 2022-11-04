@@ -1,6 +1,4 @@
-# Factions
-
-## Primary questions to answer
+# Primary questions to answer
 
 1. Where do they operate (headquarters, production, distribution, services, hideouts)
 2. Who do they engage in "business" with (buyers, sellers, etc.)
@@ -12,9 +10,9 @@
 8. How are they connected (law, politics, religion, public)
 9. How many footsoldiers?
 
-## The Bronze
+# The Bronze
 
-### Primary Answers
+## Primary Answers
 
 1. The Bronze operates exclusively in the City, primarily in the Capital District and further out in the Nicer Suburbs.
 2. The Bronze serves higher-end clientel - they're embedded in the City government, providing X for banquets, parties, and social gatherings for the elite and well-connected. Behind the scenes, the Bronze works with the Hustle to keep X flowing at speakeasies and remaining clubs and bars. This is a CLOSELY guarded secret. The Bronze receives raw material from a similarly well-connected group that services the higher-end food industry in the City.
@@ -35,7 +33,7 @@
     * Tommy "Fish" McGill (extra secret, as he's a figurehead for the Hustle)
 * Primarily made up of elves
 
-### Ideas for internal problems for the Bronze
+## Ideas for internal problems for the Bronze
 * Some of the newer members are envious of the reach of the Hustle, and believe that their leaders have too narrow an idea of success.
 * Some of the older members recognize the value in posturing and political sway, and want to set themselves up as candidates for legitimate offices.
 * Some of the members are there primarily for study of magic and the proximity to greater wizards and witches that their position in the Bronze affords them.
@@ -45,7 +43,7 @@
 * Made up of spellcasters without innate magical talent; primarily warlocks, but maybe room for elite technomancers as well?
 * The Bronze is _extremely_ predjudiced against non-magical individuals, and would remove (and likely eliminate) any member of the Empties if they became aware of their lack of magical talent
 
-## The Hustle
+# The Hustle
 
 * Primarily made up of orcs
 * Traditional Al Capone-style mob, their primary method of expansion involves removing competition
@@ -73,7 +71,7 @@
 
 
 
-## Sonny's Brigade
+# Sonny's Brigade
 
 * Swashbuckling, rough-and-tumble but generally viewed as the lesser of the evils
 * Lead by Sonny, an extremely charismatic and seemingly kind-hearted businessman who loves to lend money and favors in exchange for good will and blind eyes.
@@ -82,3 +80,24 @@
 * Of course, that means Sonny has to be a main villain at the end (hints of darkness, but ONLY hints)
 * Sonny fosters loyalty from the common people, and while he remains popular he's untouchable by the law.
 * The law, in kind, cares less about putting Sonny's Brigade away than the Hustle, as he's much less violent.
+
+# Police
+
+## Officers
+
+### Seargent Don
+
+Seargent Don is a Hobgoblin.
+
+### Officer Wes
+
+Officer Wes is a Hobgoblin and uses the Officer stat block.
+
+### Officer Brim
+
+Officer Brim is a Tiefling.
+Officer Brim uses the Officer stat block.
+
+### Officer Fick
+
+Officer Fick is a Hobgoblin and uses the Officer stat block.
