@@ -3,8 +3,11 @@
 ## Seargent Don
 
 Race: Hobgoblin
+
 Class: Hobgoblin Captain
+
 AC: 17, HP: 39, Speed: 30ft
+
 Str: 15(+2), Dex: 14(+2), Con: 14(+12), Int: 12(+1), Wis: 10(+0), Cha: 13(+1)
 
 _Martial Advantage_. Once per turn, the hobgoblin can deal an extra 3d6 damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of the hobgoblin that isn't incapacitated.
@@ -28,8 +31,11 @@ For 1 minute, the hobgoblin can utter a special command or warning whenever a no
 ## Officers
 
 Race: Hobgoblin
+
 Class: Hobgoblin
+
 AC: 18, HP: 11, Speed: 30ft
+
 Str: 13(+1), Dex: 12(+1), Con: 12(+1), Int: 12(+1), Wis: 10(+0), Cha: 13(+1)
 
 _Martial Advantage_. Once per turn, the officer can deal an extra 3d6 damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of the officer that isn't incapacitated.
