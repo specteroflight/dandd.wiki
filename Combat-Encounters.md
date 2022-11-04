@@ -1,7 +1,7 @@
 # A Little Trouble
 
 The party has found themselves on the wrong side of the law early in the campaign. The officers will use "necessary" force to subdue
-and bring in the party for questioning, but they don't want to kill anyeone.... yet.
+and bring in the party for questioning, but they don't want to kill anyone.... yet.
 
 ## Baddies Intentions
 
