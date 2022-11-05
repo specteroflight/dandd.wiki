@@ -15,7 +15,7 @@ _Martial Advantage_. Once per turn, the hobgoblin can deal an extra 3d6 damage t
 ### Actions
 
 #### _Multiattack_.
-The hobgoblin makes two baton attacks.
+Seargent Don makes two baton attacks.
 
 #### _Baton_.
 _Melee Weapon Attack_: +4 to hit, reach 5 ft., one target.
@@ -26,7 +26,7 @@ _Ranged Weapon Attack_: +4 to hit, range 30/120 ft., one target.
 _Hit_: 2d6+2 piercing damage.
 
 #### _Leadership (Recharges after a Short or Long Rest)_.
-For 1 minute, the hobgoblin can utter a special command or warning whenever a nonhostile creature that it can see within 30 feet of it makes an attack roll or a saving throw. The creature can add a d4 to its roll provided it can hear and understand the hobgoblin. A creature can benefit from only one Leadership die at a time. This effect ends if the hobgoblin is incapacitated.
+For 1 minute, Seargent Don can utter a special command or warning whenever a nonhostile creature that it can see within 30 feet of it makes an attack roll or a saving throw. The creature can add a d4 to its roll provided it can hear and understand the hobgoblin. A creature can benefit from only one Leadership die at a time. This effect ends if Seargent Don is incapacitated.
 
 ## Officers
 
