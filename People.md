@@ -128,3 +128,13 @@ SIY SWINN
 * Players should not be introduced to Tommy until later in campaign
 * No-nonsense leader, Tommy believes that violence solves everything. Tommy is just as likely to rub out an adversary as bribe them; bullets are cheaper than bribes.
 * Tommy, while prone to violence, is not prone to emotional outbursts, and generally speaks in level (if threatening) tones.
+
+# Chief of Police
+
+# Mayor
+
+# Radio Host
+
+# Bus Driver
+
+# 
