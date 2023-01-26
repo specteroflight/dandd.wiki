@@ -101,3 +101,7 @@ Officer Brim uses the Officer stat block.
 ### Officer Fick
 
 Officer Fick is a Hobgoblin and uses the Officer stat block.
+
+# Feds
+
+# 
