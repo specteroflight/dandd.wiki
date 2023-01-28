@@ -13,3 +13,13 @@
 * Main house burned down, with several polymorphed animals set free in the region
 
 # The Greasy Spider
+
+# Seganku
+## City Center
+### Police Station
+## Ritzy Part of Town
+### Mansion
+## The Hood
+## Industrial Area
+## Middle Class Suburbs
+## Farmhouse
