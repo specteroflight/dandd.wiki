@@ -6,7 +6,7 @@
 
 ## Sonny's Brigade
 
-Escalation list:
+### Escalation list:
 * Attempt to persuade a shopkeeper or business owner to switch sides
 * Attack a distillery
 * Attack a distribution center
