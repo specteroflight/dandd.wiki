@@ -7,11 +7,14 @@
 ## Sonny's Brigade
 
 ### Escalation list:
+#### Normal
 * Attempt to persuade a shopkeeper or business owner to switch sides
 * Attack a distillery
 * Attack a distribution center
+#### Abnormal
 * Contaminate Hustle product
 * Attack multiple distilleries/distribution centers in one night
+#### Extreme
 * Poison Hustle product
 * "Assassinate" Cy Swin or Perc LeMon (once players connect the Hustle and the Bronze)
 * "Assassinate" Tommy "Fish" McGill, or (once players connect the Hustle and the Bronze) Chandelle
