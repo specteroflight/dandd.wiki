@@ -137,4 +137,24 @@ SIY SWINN
 
 # Bus Driver
 
-# 
+# PCs
+## Chawn Sonnery
+* Voiced by Sammy Graves
+### Questionnaire Answers
+* Feelings about the law: Law has its purpose and when done right..... keeps people safe.... doesn't trust completely
+* What kind of neighborhood does your character live in? He's not rich by any means, but not poor, his family has an estate
+* How does he make money? He's a performer! He mostly will fight men in brawls (like RDJ's sherlock holmes) for money, when he's not fighting he collects unique trinkets for a local store that he pawns at
+* How does your character feel about prohibition? He doesn't mind a good scotch, the world will spin with alcohol, making a living on it is a given, but not a foundation for an empire (clarification?)
+* Positively: if given information and family isn't involved he will give information to the officials
+* Neutrally: alcohol with balance isn't an issue. in excess, people get hurt..... if the law is being honorable and fair.... he is all for the local law, his biggest concern is corruption
+* Negatively: he may attend a speakeasy but not habitually
+* What circles does your character run in? Fight, collect, and socialize some (clarify, add flavor)
+* What unique connections? Because he wanders from shop to shop for trinkets, he often collects information that many might not know is being shared. He does keep an ear out.
+* How secretive is he about his connections? It's not his focus, so if he had some he would probably keep it to himself unless people's lives were at stake
+* Has he had run-ins? Once with the fights he attends, he busted an old drunks nose and spent the night in a cell then was released.
+### Followups
+* It feels like Chawn doesn't have strong feelings on anything. What does he feel strongly about?
+* It sounds like Chawn's family is fairly respectable but he spends his time wandering around pawn shops and then fighting at night. It feels like that should cause his family to be a bit disappointed with him, is that accurate? If not, why not?
+* It sounds like Chawn knows a lot of seedier folks, as well as some of the more violent ones. Are there some shop owners and some fighters or fight attendees we could make Chawn familiar with?
+* It sounds like Chawn likes to keep to himself. Is he a reserved individual, or is he outgoing and just keeps things superficial?
+* Does Chawn have any other secret goals / plans / friends?
